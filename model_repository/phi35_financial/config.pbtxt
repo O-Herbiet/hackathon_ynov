@@ -5,7 +5,7 @@ backend: "python"
 # key/value structure
 parameters: {
   key: "huggingface_model",
-  value: {string_value: "/opt/tritonserver/models/phi3_financial/"}
+  value: {string_value: "microsoft/Phi-3.5-mini-instruct"}
 }
 # The maximum number of tokens to generate in response
 # to our input
